@@ -9,3 +9,4 @@ Here is my technical writing documentation.
 --- | --- | --- | --- | --- 
 | col1 text | col2 text | col3 text | col4 text | col5 text |
 
+![At work in IT support](https://user-images.githubusercontent.com/95092053/144252570-6f53956e-34bf-4336-a6ea-1c854e05e825.jpg)
