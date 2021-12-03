@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Title1](#Welcome-to-the-software-documentation-H-M-wiki!)
 2. [Subtitle1](#Now-I-begin)
+3. [Exercise1](#Exercise-1-:-Simple-instruction-how-to-use-a-smartphone-calculator)
 
 
 
@@ -18,7 +19,7 @@ Here is my technical writing documentation.
 
 ![At work in IT support](https://user-images.githubusercontent.com/95092053/144252570-6f53956e-34bf-4336-a6ea-1c854e05e825.jpg)
 
-### Exercise: Simple instruction how to use a smartphone calculator
+### Exercise 1: Simple instruction how to use a smartphone calculator
 The calculator is intended for simple mathematical calculations like adding, subtracting, multiplying.
 To find it, touch the tool icon on your smartphone screen to open it. Subsequently, open the calculator in the same way. 
 To sum up the price for coffee and sandwich, proceed as follows:
