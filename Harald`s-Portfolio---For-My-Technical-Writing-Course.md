@@ -1,12 +1,12 @@
 # Table of Contents
-1. [Title1](#Welcome-to-the-software-documentation-H-M-wiki!)
+1. [Title1](#Welcome-to-the-software-documentation-H-M-wiki-!)
 2. [Subtitle1](#Now-I-begin)
 3. [Exercise1](#Exercise-1-:-Simple-instruction-how-to-use-a-smartphone-calculator)
 
 
 
-
-# Welcome to the software-documentation-H-M wiki!
+  
+# Welcome to the software-documentation H M wiki!
 
 ## Now I begin
 
