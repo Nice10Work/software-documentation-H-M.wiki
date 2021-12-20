@@ -21,7 +21,7 @@ Here is my technical writing documentation.
 
 ### Exercise 1: Simple instruction how to use a smartphone calculator
 The calculator is intended for simple mathematical calculations like adding, subtracting, multiplying.
-To find it, touch the tool icon on your smartphone screen to open it. Subsequently, open the calculator in the same way. 
+To find it, tap the tool icon on your smartphone screen to open it. Subsequently, open the calculator in the same way. 
 To sum up the price for coffee and sandwich, proceed as follows:
 
 1. Press the digit one (1) first.
